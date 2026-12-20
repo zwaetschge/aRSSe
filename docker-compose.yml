@@ -14,7 +14,7 @@ services:
   # Miniflux - RSS Aggregator (Ingestion Layer)
   # ============================================
   miniflux:
-    image: miniflux/miniflux:2.3.3
+    image: miniflux/miniflux:2.3.6
     container_name: arsse-miniflux
     logging: *default-logging
     # Miniflux schreibt nur in die Datenbank und braucht keine Rechte
