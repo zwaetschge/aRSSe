@@ -5,5 +5,5 @@
 # Update the lock after changing requirements.in:
 #   pip-compile --generate-hashes --output-file=requirements.txt requirements.in
 -r requirements.in
-pytest>=8,<9
+pytest>=9.2.0,<10
 pip-tools>=7.4,<8
