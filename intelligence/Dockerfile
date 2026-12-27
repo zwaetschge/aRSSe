@@ -1,6 +1,6 @@
 # python:3.11-slim (3.11.16, Debian trixie), pinned by digest so a rebuild
 # uses the same base; Dependabot proposes updates
-FROM python:3.11-slim@sha256:da047cb8f9d1d98e5c070f5300ba9f7274e33b8fc0e5be5ed88740aed1b95ba9
+FROM python:3.11-slim@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d
 
 LABEL maintainer="aRSSe Project"
 LABEL description="Intelligence Layer for aRSSe News Aggregator"
